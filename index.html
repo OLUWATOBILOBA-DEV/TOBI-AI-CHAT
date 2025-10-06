@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<title>AI Chat App</title>
+</head>
+
+
+<body>
+    <div class="app-layout">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="image/imgi_3_default.jpg" alt="Logo" class="logo">
+                <span class="app-name">TOBI AI</span>
+                <button id="sidebarToggle" class="sidebar-toggle" title="Toggle Menu">
+                    <span>&#9776;</span>
+                </button>
+            </div>
+            <button id="newChatBtn" class="new-chat-btn" title="New Chat">
+                <span class="icon">&#10010;</span> <span>New Chat</span>
+            </button>
+            <ul class="chat-list" id="chatList">
+                <!-- Chat items will be rendered here -->
+            </ul>
+        </nav>
+        <main class="main-area" id="mainArea">
+            <header class="chat-header" id="chatHeader">
+                <div class="chat-title-area">
+                    <span class="chat-title" id="chatTitle">TOBI AI Chat App</span>
+                    <button id="deleteChatBtn" class="delete-chat-btn" title="Delete Chat" style="display:none;">
+                        <span>&#128465;</span>
+                    </button>
+                </div>
+            </header>
+            <section class="chat-section">
+                <div class="chat-box" id="chatBox">
+                    <!-- Messages will appear here -->
+                    <div id="thinking" class="thinking">
+                        AI is thinking<span id="dots">...</span>
+                    </div>
+                </div>
+                <div class="input-area">
+                    <input type="text" placeholder="Type your message..." id="prompts">
+                    <button id="sendBtn" title="Send">
+                        <span>&#10148;</span>
+                    </button>
+                </div>
+            </section>
+            <section class="placeholder" id="placeholder" style="display:none;">
+                <div class="placeholder-content">
+                    <h2>Start a new conversation</h2>
+                    <p>Click "New Chat" to begin or select a previous chat from the menu.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</body>
+
+</html>
